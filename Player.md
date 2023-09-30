@@ -28,8 +28,12 @@
 [![pPqJULd.md.png](https://z1.ax1x.com/2023/09/30/pPqJULd.md.png)](https://imgse.com/i/pPqJULd)
 [![pPqJwdI.md.png](https://z1.ax1x.com/2023/09/30/pPqJwdI.md.png)](https://imgse.com/i/pPqJwdI)
 [![pPqJ0ot.md.png](https://z1.ax1x.com/2023/09/30/pPqJ0ot.md.png)](https://imgse.com/i/pPqJ0ot)
+[![pPqUClT.md.png](https://z1.ax1x.com/2023/09/30/pPqUClT.md.png)](https://imgse.com/i/pPqUClT)
 [![pPqJDFP.md.png](https://z1.ax1x.com/2023/09/30/pPqJDFP.md.png)](https://imgse.com/i/pPqJDFP)
 [![pPqJrJf.md.png](https://z1.ax1x.com/2023/09/30/pPqJrJf.md.png)](https://imgse.com/i/pPqJrJf)
+[![pPqUSf0.md.png](https://z1.ax1x.com/2023/09/30/pPqUSf0.md.png)](https://imgse.com/i/pPqUSf0)
+[![pPqNzYq.md.png](https://z1.ax1x.com/2023/09/30/pPqNzYq.md.png)](https://imgse.com/i/pPqNzYq)
+
 ### 按键
     描述           Bve按钮编号     键盘对应按钮
     预选模式升       C1             PageUP
