@@ -11,7 +11,6 @@
     CTC         Continuous Train Control                连续列车控制（列车控制级别）
     CTC_MA      Movement authority in CTC level         CTC 级别的移动授权
     EB          Emergency Brake                         紧急制动
-    EBIC        Emergency Braking Initiation Curve      紧急制动触发曲线
     HMI         human-machine interface                 人机界面
     ITC         Intermittent Train Control              列车点式控制（列车控制级别）
     IXLC        Interlocking train control              联锁列车控制（列车控制级别）
@@ -19,6 +18,8 @@
     OBCU        On-board Control Unit                   车载控制单元
     RM (mode)   Restricted Mode                         限制模式
     SM          Supervised Mode                         监督模式
+    WCU         Wayside Control Unit                    轨旁控制单元
+
 ### HMI说明
 **（图片来自西门子，仅作解释HMI使用，未经允许禁止转载和引用）**
 [![pPqJdeA.md.png](https://z1.ax1x.com/2023/09/30/pPqJdeA.md.png)](https://imgse.com/i/pPqJdeA)
