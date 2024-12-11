@@ -20,21 +20,6 @@
     SM          Supervised Mode                         监督模式
     WCU         Wayside Control Unit                    轨旁控制单元
 
-### HMI说明
-**（图片来自西门子，仅作解释HMI使用，未经允许禁止转载和引用）**
-[![pPqJdeA.md.png](https://z1.ax1x.com/2023/09/30/pPqJdeA.md.png)](https://imgse.com/i/pPqJdeA)
-[![pPqJJzD.md.png](https://z1.ax1x.com/2023/09/30/pPqJJzD.md.png)](https://imgse.com/i/pPqJJzD)
-[![pPqJNsH.md.png](https://z1.ax1x.com/2023/09/30/pPqJNsH.md.png)](https://imgse.com/i/pPqJNsH)
-[![pPqJtQe.md.png](https://z1.ax1x.com/2023/09/30/pPqJtQe.md.png)](https://imgse.com/i/pPqJtQe)
-[![pPqJULd.md.png](https://z1.ax1x.com/2023/09/30/pPqJULd.md.png)](https://imgse.com/i/pPqJULd)
-[![pPqJwdI.md.png](https://z1.ax1x.com/2023/09/30/pPqJwdI.md.png)](https://imgse.com/i/pPqJwdI)
-[![pPqJ0ot.md.png](https://z1.ax1x.com/2023/09/30/pPqJ0ot.md.png)](https://imgse.com/i/pPqJ0ot)
-[![pPqUClT.md.png](https://z1.ax1x.com/2023/09/30/pPqUClT.md.png)](https://imgse.com/i/pPqUClT)
-[![pPqJDFP.md.png](https://z1.ax1x.com/2023/09/30/pPqJDFP.md.png)](https://imgse.com/i/pPqJDFP)
-[![pPqJrJf.md.png](https://z1.ax1x.com/2023/09/30/pPqJrJf.md.png)](https://imgse.com/i/pPqJrJf)
-[![pPqUSf0.md.png](https://z1.ax1x.com/2023/09/30/pPqUSf0.md.png)](https://imgse.com/i/pPqUSf0)
-[![pPqNzYq.md.png](https://z1.ax1x.com/2023/09/30/pPqNzYq.md.png)](https://imgse.com/i/pPqNzYq)
-
 ### 按键
     描述           Bve按钮编号     键盘对应按钮
     预选模式升       C1             PageUP
